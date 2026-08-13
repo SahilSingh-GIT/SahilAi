@@ -1,0 +1,16 @@
+{
+  "name": "sahilai",
+  "version": "1.0.0",
+  "description": "Portfolio",
+  "scripts": {
+    "install:all": "npm i && cd client && npm i && cd ../server && npm i",
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "ingest": "cd server && npm run ingest"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
