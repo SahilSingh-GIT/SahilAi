@@ -50,7 +50,7 @@ const Chat = ({ suggestedQuestion, clearSuggested }) => {
     abortControllerRef.current = new AbortController();
 
     try {
-      const response = await fetch('https://sahilai.onrender.com/api/chat', {
+      const response = await fetch('https://sahilai-8735.onrender.com/api/chat', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
